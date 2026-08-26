@@ -11,4 +11,4 @@ Sou estudante do 1º semestre de Análise e Desenvolvimento de Sistemas (ADS). E
 * Em breve! Desenvolvendo meus primeiros projetos práticos na faculdade.
 
 ### 📫 Como me encontrar
-* **LinkedIn:** https://linkedin.com/in/seu-perfil-aqui
+* **LinkedIn:** www.linkedin.com/in/thiagohenrique01
